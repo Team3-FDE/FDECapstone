@@ -1,0 +1,13 @@
+{
+  "name": "playclay-lead-analysis",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PlayClay Lead Analysis prototype and its test suite",
+  "scripts": {
+    "test": "node --test --test-concurrency=4 \"tests/**/*.test.js\"",
+    "start": "python -m http.server 8765 --directory web"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}

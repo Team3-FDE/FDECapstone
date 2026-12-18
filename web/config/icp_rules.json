@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0-placeholder",
+  "note": "Placeholder ICP until OQ-1 is answered by the product owner.",
+  "fields": [
+    { "field": "industry", "label": "Industry", "rule": "in", "values": ["Software", "Financial services", "Healthcare", "Pharmaceuticals"] },
+    { "field": "employees", "label": "Company size", "rule": "range", "min": 100, "max": 5000, "format": "number" },
+    { "field": "annualRevenue", "label": "Annual revenue", "rule": "range", "min": 50000000, "format": "currency" },
+    { "field": "country", "label": "Country", "rule": "in", "values": ["India"] },
+    { "field": "title", "label": "Job title", "rule": "in", "values": ["IT Director", "Head of Procurement", "CFO", "Founder"] }
+  ]
+}

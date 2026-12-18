@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0-placeholder",
+  "note": "Placeholder stalled-engagement and duplicate criteria until OQ-4 is answered.",
+  "stalled": {
+    "no_activity_days": 14,
+    "min_lead_age_days": 7,
+    "exclude_statuses": ["Converted", "Not Converted"]
+  },
+  "duplicate": {
+    "match_on": [["email"], ["phone"], ["lastName", "company"]]
+  }
+}

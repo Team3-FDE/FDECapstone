@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0-placeholder",
+  "note": "Placeholder required fields until OQ-5 is answered.",
+  "fields": [
+    { "field": "company", "label": "Company" },
+    { "field": "title", "label": "Job title" },
+    { "field": "email", "label": "Email" },
+    { "field": "phone", "label": "Phone" },
+    { "field": "industry", "label": "Industry" },
+    { "field": "employees", "label": "Company size" },
+    { "field": "annualRevenue", "label": "Annual revenue" },
+    { "field": "enquirySource", "label": "Enquiry source" },
+    { "field": "city", "label": "City" },
+    { "field": "country", "label": "Country" }
+  ]
+}
