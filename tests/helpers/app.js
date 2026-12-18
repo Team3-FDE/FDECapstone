@@ -1,11 +1,11 @@
-// Loads the real web/ scripts, in index.html order, into a fresh jsdom window.
+// Loads the real app scripts, in index.html order, into a fresh jsdom window.
 // Config files are served from disk through a stubbed fetch; no network is used.
 const fs = require('node:fs');
 const path = require('node:path');
 const { webcrypto } = require('node:crypto');
 const { JSDOM } = require('jsdom');
 
-const WEB = path.resolve(__dirname, '../../web');
+const WEB = path.resolve(__dirname, '../..');
 const INDEX = fs.readFileSync(path.join(WEB, 'index.html'), 'utf8');
 const SCRIPTS = [...INDEX.matchAll(/<script src="([^"]+)"><\/script>/g)].map((m) => m[1]);
 

@@ -1,5 +1,5 @@
 // T-08 · ComputedProfileBuilder (FR-19 – FR-39, DI-01, DI-05)
-// Expected values are worked out by hand from the rule files in web/config,
+// Expected values are worked out by hand from the rule files in config/,
 // not read back from the builder.
 const { test, before, after } = require('node:test');
 const assert = require('node:assert/strict');
