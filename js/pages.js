@@ -20,10 +20,6 @@
           </label>
           <p class="form-error" role="alert" hidden></p>
           <button class="btn btn--primary btn--block" type="submit">Sign in</button>
-          <p class="login__hint">
-            Synthetic demo users: <code>demo.manager</code> or <code>asha.rep</code>,
-            password <code>demo-only</code>.
-          </p>
         </form>
       </div>`);
 
